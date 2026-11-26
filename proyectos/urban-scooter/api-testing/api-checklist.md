@@ -94,6 +94,6 @@
 | --- | --- | --- | --- |
 | 51 | Cancelar un pedido sin proporcionar track: 400 Bad Request, {"message": "No hay suficientes datos para la búsqueda"}. | APROBADO |  |
 | 52 | Cancelar un pedido con track inexistente: 404 Not Found, {"message": "Pedido no encontrado"}. | APROBADO |  |
-| 53 | Cancelar un pedido aceptado por un repartidor: 409 Conflict, {"message": "El pedido se está procesando"}. | NO APROBADO | BUG- T4-021 |
+| 53 | Cancelar un pedido aceptado por un repartidor: 409 Conflict, {"message": "El pedido se está procesando"}. | NO APROBADO | [BUG- T4-021](../bug-reports/BUG-T4-021.pdf) |
 
 [Volver al caso de estudio](../README.md)

@@ -60,6 +60,10 @@ Artefacto elaborado en draw.io para organizar el análisis de los requisitos del
 - [Ver mapa mental (PNG)](web-testing/order-form-mind-map.png): vista general del artefacto.
 - [Descargar mapa mental editable (.drawio)](web-testing/order-form-mind-map.drawio): archivo original para abrir en [diagrams.net](https://app.diagrams.net/) y ampliar o consultar sus detalles.
 
-Se omiten enlaces privados a Jira, capturas incrustadas de las tablas y enlaces al servidor temporal. Los informes completos de defectos quedan pendientes de revisión de permisos y anonimización.
+### Informes de errores
+
+- [Consultar los cuatro informes de errores (PDF)](bug-reports/README.md): ejemplos de Web, Mobile y API, con evidencias y trazabilidad a los entregables.
+
+Se omiten enlaces privados a Jira, capturas incrustadas de las tablas y enlaces al servidor temporal. Los informes seleccionados se presentan en versión pública con datos de identificación ocultos cuando corresponde.
 
 [Volver al portafolio](../../README.md)

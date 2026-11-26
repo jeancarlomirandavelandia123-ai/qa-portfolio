@@ -6,7 +6,7 @@
 
 | ID | Descripción de la revisión | Chrome 157 – 1920 × 1080 | Opera 140 – 1280 × 720 | ID del bug |
 | --- | --- | --- | --- | --- |
-| 1 | Botón «Sí»: Confirma el pedido y muestra su número. | NO APROBADO | APROBADO | BUG-T2.2-001 |
+| 1 | Botón «Sí»: Confirma el pedido y muestra su número. | NO APROBADO | APROBADO | [BUG-T2.2-001](../bug-reports/BUG-T2.2-001.pdf) |
 | 2 | Botón «Estado del pedido»: Muestra el campo "Número de pedido". | APROBADO | APROBADO |  |
 | 3 | Botón «Pedir»: Abre el formulario "Para quién es el scooter". | APROBADO | APROBADO |  |
 | 4 | Campo "Número de pedido": Al introducir un número válido y pulsar Enter, muestra la información del pedido. | NO APROBADO | NO APROBADO | BUG-T2.2-002 |
@@ -29,15 +29,15 @@
 | 21 | Cálculo del alquiler: La fecha de finalización considera la entrega efectiva y los días contratados. | NO APROBADO | APROBADO | BUG-T2.2-005 |
 | 22 | Estado "El periodo de alquiler terminó": Se muestra al finalizar el alquiler, según la actualización del frontend. | BLOQUEADO | BLOQUEADO | BUG-T2.2-008 |
 | 23 | Estado anterior al fin del alquiler: Conserva su texto y pasa a gris. | BLOQUEADO | BLOQUEADO | BUG-T2.2-008 |
-| 24 | Cancelación disponible: El pedido puede cancelarse antes de que el repartidor lo recoja. | NO APROBADO | NO APROBADO | BUG-T2.2-006 |
+| 24 | Cancelación disponible: El pedido puede cancelarse antes de que el repartidor lo recoja. | NO APROBADO | NO APROBADO | [BUG-T2.2-006](../bug-reports/BUG-T2.2-006.pdf) |
 | 25 | Cancelación no disponible: El botón "Cancelar el pedido" no admite clics cuando el repartidor ya tiene el pedido. | NO APROBADO | NO APROBADO | BUG-T2.2-007 |
 | 26 | Botón "Cancelar el pedido": Abre la ventana de confirmación. | APROBADO | APROBADO |  |
 | 27 | Ventana de confirmación: Muestra "¿Deseas cancelar el pedido?" y los botones "Cancelar" y "Atrás". | APROBADO | APROBADO |  |
 | 28 | Botón "Atrás": Regresa a la pantalla de estado sin cancelar el pedido. | APROBADO | APROBADO |  |
-| 29 | Botón "Cancelar": Confirma la cancelación del pedido. | NO APROBADO | NO APROBADO | BUG-T2.2-006 |
+| 29 | Botón "Cancelar": Confirma la cancelación del pedido. | NO APROBADO | NO APROBADO | [BUG-T2.2-006](../bug-reports/BUG-T2.2-006.pdf) |
 | 30 | Confirmación de cancelación: Muestra el mensaje de cancelación y el botón "Bien". | APROBADO | APROBADO |  |
 | 31 | Botón "Bien": Regresa a la página de inicio. | APROBADO | APROBADO |  |
-| 32 | Pedido cancelado: Se elimina del sistema y ya no puede consultarse. | NO APROBADO | NO APROBADO | BUG-T2.2-006 |
+| 32 | Pedido cancelado: Se elimina del sistema y ya no puede consultarse. | NO APROBADO | NO APROBADO | [BUG-T2.2-006](../bug-reports/BUG-T2.2-006.pdf) |
 | 33 | Pedido atrasado: Se identifica como atrasado si no se entrega antes de terminar la fecha programada. | APROBADO | APROBADO |  |
 | 34 | Estado de retraso: Muestra "El repartidor o repartidora se demoró". | APROBADO | APROBADO |  |
 | 35 | Aviso de retraso: Muestra el mensaje de demora y el número de soporte 0101 en rojo. | APROBADO | APROBADO |  |

@@ -7,11 +7,11 @@
 | ID | Nombre | Resultado | ID bug |
 | --- | --- | --- | --- |
 | 1 | Ausencia de notificación un minuto antes de la hora establecida (21:58) | APROBADO |  |
-| 2 | Recepción de notificación cuando faltan 2 horas | NO APROBADO | BUG- T3-001 |
+| 2 | Recepción de notificación cuando faltan 2 horas | NO APROBADO | [BUG- T3-001](../bug-reports/BUG-T3-001.pdf) |
 | 3 | Ausencia de notificación un minuto después de la hora establecida (22:00) | APROBADO |  |
-| 4 | Contenido de notificación de plazo de entrega | BLOQUEADO | BUG- T3-001 |
-| 5 | Navegación desde la notificación a Mis pedidos | BLOQUEADO | BUG- T3-001 |
-| 6 | Diseño visual de la notificación push | BLOQUEADO | BUG- T3-001 |
+| 4 | Contenido de notificación de plazo de entrega | BLOQUEADO | [BUG- T3-001](../bug-reports/BUG-T3-001.pdf) |
+| 5 | Navegación desde la notificación a Mis pedidos | BLOQUEADO | [BUG- T3-001](../bug-reports/BUG-T3-001.pdf) |
+| 6 | Diseño visual de la notificación push | BLOQUEADO | [BUG- T3-001](../bug-reports/BUG-T3-001.pdf) |
 | 7 | Aviso sin Internet en Inicio de sesión | NO APROBADO | BUG- T3-002 |
 | 8 | Aviso sin Internet al presionar "Olvidé la contraseña" | NO APROBADO | BUG- T3-004 |
 | 9 | Aviso sin conexión al presionar el botón "?". | NO APROBADO | BUG- T3-005 |
@@ -58,7 +58,7 @@ Google APIs Intel x86_64 Atom System Image | API 28 | Resolution 1080x1920 | And
 **Entorno:** Android Studio Quail 3 | 2026.1.3
 Google APIs Intel x86_64 Atom System Image | API 28 | Resolution 1080x1920 | Android 9.0
 
-**Estado registrado:** NO APROBADO · **ID bug:** BUG- T3-001
+**Estado registrado:** NO APROBADO · **ID bug:** [BUG- T3-001](../bug-reports/BUG-T3-001.pdf)
 
 ## Caso 3 — Ausencia de notificación un minuto después de la hora establecida (22:00)
 
@@ -91,7 +91,7 @@ Google APIs Intel x86_64 Atom System Image | API 28 | Resolution 1080x1920 | And
 **Entorno:** Android Studio Quail 3 | 2026.1.3
 Google APIs Intel x86_64 Atom System Image | API 28 | Resolution 1080x1920 | Android 9.0
 
-**Estado registrado:** BLOQUEADO · **ID bug:** BUG- T3-001
+**Estado registrado:** BLOQUEADO · **ID bug:** [BUG- T3-001](../bug-reports/BUG-T3-001.pdf)
 
 ## Caso 5 — Navegación desde la notificación a Mis pedidos
 
@@ -108,7 +108,7 @@ Google APIs Intel x86_64 Atom System Image | API 28 | Resolution 1080x1920 | And
 **Entorno:** Android Studio Quail 3 | 2026.1.3
 Google APIs Intel x86_64 Atom System Image | API 28 | Resolution 1080x1920 | Android 9.0
 
-**Estado registrado:** BLOQUEADO · **ID bug:** BUG- T3-001
+**Estado registrado:** BLOQUEADO · **ID bug:** [BUG- T3-001](../bug-reports/BUG-T3-001.pdf)
 
 ## Caso 6 — Diseño visual de la notificación push
 
@@ -125,7 +125,7 @@ Google APIs Intel x86_64 Atom System Image | API 28 | Resolution 1080x1920 | And
 **Entorno:** Android Studio Quail 3 | 2026.1.3
 Google APIs Intel x86_64 Atom System Image | API 28 | Resolution 1080x1920 | Android 9.0
 
-**Estado registrado:** BLOQUEADO · **ID bug:** BUG- T3-001
+**Estado registrado:** BLOQUEADO · **ID bug:** [BUG- T3-001](../bug-reports/BUG-T3-001.pdf)
 
 ## Caso 7 — Aviso sin Internet en Inicio de sesión
 
