@@ -27,11 +27,18 @@ Los hallazgos describen observaciones del entorno de pruebas académico; no son 
 
 ## Resultados y entregables
 
-- Proyecto final aprobado tras revisión académica.
-- Mapa mental del formulario de pedido.
-- Lista de comprobación de estado del pedido y tabla de validación de datos.
-- Casos de prueba móviles y lista de comprobación de back-end.
-- Informes de defectos y evidencias de ejecución.
+La siguiente tabla recoge los estados de la entrega final de las tareas 2, 3 y 4. En web, cada revisión o condición tiene un resultado por navegador; no se trata de casos únicos adicionales.
+
+| Componente / entregable | Unidad | Total | Aprobado | No aprobado | Bloqueado |
+| --- | --- | --- | --- | --- | --- |
+| Estado del pedido – Chrome | Revisión | 36 | 21 | 13 | 2 |
+| Estado del pedido – Opera | Revisión | 36 | 25 | 9 | 2 |
+| Validación de datos – Chrome | Condición | 71 | 46 | 25 | 0 |
+| Validación de datos – Opera | Condición | 71 | 46 | 25 | 0 |
+| Mobile | Caso de prueba | 19 | 9 | 7 | 3 |
+| API / Back-end | Revisión | 44 | 23 | 21 | 0 |
+
+Los resultados no aprobados corresponden a verificaciones que no satisficieron el resultado esperado registrado; los bloqueados no pudieron completarse. Las cifras cuentan verificaciones, no defectos únicos. El proyecto incluye también un mapa mental y reportes de defectos en Jira.
 
 ## Herramientas
 
@@ -39,6 +46,13 @@ Postman, SQL, PostgreSQL, Jira, Figma, draw.io, Android Studio, Chrome DevTools,
 
 ## Evidencias
 
-Pendiente de incorporar versiones exportadas y anonimizadas de los entregables, capturas e informes de defectos. No se incluyen enlaces al servidor temporal de pruebas.
+Extractos de los entregables originales en Markdown, con los estados registrados en la entrega final:
+
+- [Web: lista de comprobación del estado del pedido](web-testing/order-status-checklist.md)
+- [Web: validación de datos del formulario](web-testing/data-validation.md)
+- [Mobile: casos de prueba](mobile-testing/mobile-test-cases.md)
+- [Back-end: lista de comprobación API](api-testing/api-checklist.md)
+
+Se omiten enlaces privados a Jira, capturas incrustadas y enlaces al servidor temporal. El mapa mental y los informes completos de defectos quedan pendientes de revisión de permisos y anonimización.
 
 [Volver al portafolio](../../README.md)
