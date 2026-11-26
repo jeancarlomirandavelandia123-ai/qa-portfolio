@@ -53,6 +53,13 @@ Extractos de los entregables originales en Markdown, con los estados registrados
 - [Mobile: casos de prueba](mobile-testing/mobile-test-cases.md)
 - [Back-end: lista de comprobación API](api-testing/api-checklist.md)
 
-Se omiten enlaces privados a Jira, capturas incrustadas y enlaces al servidor temporal. El mapa mental y los informes completos de defectos quedan pendientes de revisión de permisos y anonimización.
+### Mapa mental del formulario de pedido
+
+Artefacto elaborado en draw.io para organizar el análisis de los requisitos del formulario de pedido de Urban Scooter en dos ramas principales: funcionalidad e interfaz. Sirvió como apoyo para identificar los elementos que debían revisarse durante el diseño de pruebas web.
+
+- [Ver mapa mental (PNG)](web-testing/order-form-mind-map.png): vista general del artefacto.
+- [Descargar mapa mental editable (.drawio)](web-testing/order-form-mind-map.drawio): archivo original para abrir en [diagrams.net](https://app.diagrams.net/) y ampliar o consultar sus detalles.
+
+Se omiten enlaces privados a Jira, capturas incrustadas de las tablas y enlaces al servidor temporal. Los informes completos de defectos quedan pendientes de revisión de permisos y anonimización.
 
 [Volver al portafolio](../../README.md)
