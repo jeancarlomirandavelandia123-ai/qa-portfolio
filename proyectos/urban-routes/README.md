@@ -28,7 +28,21 @@ Automatizar pruebas funcionales de una aplicación web de solicitud de transport
 
 ## Resultados y entregables
 
-Desarrollé un conjunto de pruebas automatizadas y código organizado para validar funcionalidades de la aplicación web. La evidencia de la ejecución final y su número de pruebas se incorporarán cuando se disponga del registro correspondiente.
+El código original contiene nueve pruebas automatizadas. El README académico registra **9 pruebas aprobadas (PASSED)** en la verificación original. No se adjunta un registro de Pytest de esa ejecución ni se ha realizado una nueva ejecución para el portafolio.
+
+| Prueba | Verificación principal |
+| --- | --- |
+| `test_set_route` | Direcciones de origen y destino. |
+| `test_select_comfort` | Tarifa Comfort seleccionada. |
+| `test_set_phone` | Cierre del formulario tras confirmar el teléfono. |
+| `test_add_card` | Tarjeta seleccionada como método de pago. |
+| `test_message_for_driver` | Mensaje introducido correctamente. |
+| `test_blanket_and_tissues` | Opción de manta y pañuelos activada. |
+| `test_two_ice_creams` | Contador igual a dos. |
+| `test_request_taxi` | Aparición del modal Buscar automóvil. |
+| `test_complete_taxi_order` | Flujo integrado de pedido hasta el modal de búsqueda. |
+
+La prueba E2E verifica la configuración del pedido y la aparición del modal de búsqueda; no comprueba la llegada del conductor ni la finalización del viaje.
 
 ## Herramientas
 
@@ -36,6 +50,6 @@ Python, Selenium WebDriver, Pytest, PyCharm, Chrome, Git y GitHub.
 
 ## Evidencias
 
-Repositorio académico: `qa-project-Urban-Routes-es`. El enlace público al código y las capturas de resultados se incorporarán después de verificar el acceso y revisar el contenido del repositorio.
+Repositorio académico original: `qa-project-Urban-Routes-es` (privado). La publicación de código y capturas queda sujeta a la autorización correspondiente y a la revisión de datos de prueba. El servidor académico es temporal.
 
 [Volver al portafolio](../../README.md)
