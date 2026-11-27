@@ -13,7 +13,7 @@ Soy QA Engineer formado en TripleTen, con experiencia práctica en proyectos aca
 | Urban Scooter | Evaluar la calidad de una aplicación de alquiler de scooters en web, móvil y back-end | Postman, SQL, PostgreSQL, Jira, Figma, Android Studio | [Ver proyecto](proyectos/urban-scooter/README.md) |
 | Urban Routes | Automatizar pruebas funcionales de una aplicación web de transporte | Python, Selenium WebDriver, Pytest, Git | [Ver proyecto](proyectos/urban-routes/README.md) |
 
-Los dos proyectos fueron desarrollados como parte de mi formación en TripleTen, no como experiencia laboral para clientes. Las evidencias descargables y el acceso al código fuente se incorporarán tras comprobar sus permisos de publicación y accesibilidad.
+Los dos proyectos fueron desarrollados como parte de mi formación en TripleTen. El portafolio incluye documentación técnica, listas de comprobación, casos de prueba, informes de defectos con evidencias gráficas y código fuente de automatización. Los proyectos corresponden a experiencias prácticas académicas y no a trabajos realizados para clientes.
 
 ## Competencias técnicas
 
