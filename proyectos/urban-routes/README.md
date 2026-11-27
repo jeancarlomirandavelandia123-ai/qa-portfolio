@@ -48,8 +48,13 @@ La prueba E2E verifica la configuración del pedido y la aparición del modal de
 
 Python, Selenium WebDriver, Pytest, PyCharm, Chrome, Git y GitHub.
 
-## Evidencias
+## Evidencias y código
 
-Repositorio académico original: `qa-project-Urban-Routes-es` (privado). La publicación de código y capturas queda sujeta a la autorización correspondiente y a la revisión de datos de prueba. El servidor académico es temporal.
+- [Código de automatización: main.py](automation/main.py).
+- [Configuración de datos: data.py](automation/data.py).
+- [Dependencias](automation/requirements.txt).
+- [Instrucciones de ejecución y alcance](automation/README.md).
+
+La publicación del código académico está autorizada por TripleTen, según la confirmación recibida. Esta versión deriva del proyecto académico original `qa-project-Urban-Routes-es`. Se retiraron la URL temporal y los datos de prueba de la configuración; se conserva la lógica de las pruebas. No se han ejecutado nuevamente las pruebas en el entorno académico.
 
 [Volver al portafolio](../../README.md)
